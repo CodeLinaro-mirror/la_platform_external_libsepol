@@ -1,0 +1,9 @@
+This directory contains libsepol, the SELinux binary policy library.
+Upstream git repository is https://github.com/SELinuxProject/selinux
+(libsepol subdirectory) and official releases are available from
+https://github.com/SELinuxProject/selinux/wiki/Releases.
+
+Last updated to libsepol 2.4.
+
+New files added for Android:
+* libsepol/Android.mk (later added upstream)
